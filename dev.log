@@ -1,0 +1,589 @@
+
+> crown-encaixes-pro@1.0.0 dev
+> concurrently "npm run dev:server" "npm run dev:client"
+
+[0] 
+[0] > crown-encaixes-pro@1.0.0 dev:server
+[0] > node --watch backend/server.js
+[0] 
+[1] 
+[1] > crown-encaixes-pro@1.0.0 dev:client
+[1] > vite
+[1] 
+[1] 
+[1]   [32m[1mVITE[22m v6.4.2[39m  [2mready in [0m[1m439[22m[2m[0m ms[22m
+[1] 
+[1]   [32mÔ×£[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[1] [2m  [32mÔ×£[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m10:52:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/TabelaResultado.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[1] [2m10:52:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx[22m
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m10:54:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx[22m
+[1] [2m10:54:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m11:03:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Historico.jsx, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx[22m
+[1] [2m11:03:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m11:03:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m11:03:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[1] [2m11:06:04[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/base/search?q=eduard[39m
+[1] AggregateError [ECONNREFUSED]: 
+[1]     at internalConnectMultiple (node:net:1142:49)
+[1]     at afterConnectMultiple (node:net:1723:7)
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m11:06:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Historico.jsx, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx[22m
+[1] [2m11:06:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m11:06:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m11:06:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m11:07:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m11:09:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Historico.jsx[22m
+[1] [2m11:09:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Historico.jsx[22m
+[1] [2m11:09:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m11:09:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m11:10:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m11:29:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Historico.jsx[22m
+[1] [2m11:29:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mÔ£¿ new dependencies optimized: [33mjspdf, jspdf-autotable[32m[39m
+[1] [2m11:29:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mÔ£¿ optimized dependencies changed. reloading[39m
+[1] [2m11:29:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/TabelaResultado.jsx, /src/index.css[22m
+[1] [2m11:29:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m11:30:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m11:36:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Historico.jsx[22m
+[1] [2m11:40:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/TabelaResultado.jsx, /src/index.css[22m
+[1] [2m11:40:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m11:40:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Historico.jsx[22m
+[1] [2m12:05:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m12:07:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m12:08:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m12:13:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:13:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:14:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:15:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:15:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m12:22:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx, /src/pages/Historico.jsx[22m
+[1] [2m12:22:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[1] [2m12:22:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/history[39m
+[1] AggregateError [ECONNREFUSED]: 
+[1]     at internalConnectMultiple (node:net:1142:49)
+[1]     at afterConnectMultiple (node:net:1723:7)
+[1] [2m12:22:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/base/status[39m
+[1] AggregateError [ECONNREFUSED]: 
+[1]     at internalConnectMultiple (node:net:1142:49)
+[1]     at afterConnectMultiple (node:net:1723:7)
+[1] [2m12:22:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/history[39m
+[1] AggregateError [ECONNREFUSED]: 
+[1]     at internalConnectMultiple (node:net:1142:49)
+[1]     at afterConnectMultiple (node:net:1723:7)
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m12:24:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m12:24:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:26:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:30:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m14:43:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m15:13:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[1] [2m15:13:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m15:14:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:14:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:19:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m15:19:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx, /src/pages/Historico.jsx, /src/pages/Busca.jsx[22m
+[0] Restarting 'backend/server.js'
+[1] [2m15:19:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Busca.jsx, /src/index.css[22m
+[1] [2m15:19:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/base/status[39m
+[1] AggregateError [ECONNREFUSED]: 
+[1]     at internalConnectMultiple (node:net:1142:49)
+[1]     at afterConnectMultiple (node:net:1723:7)
+[1] [2m15:19:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/history[39m
+[1] AggregateError [ECONNREFUSED]: 
+[1]     at internalConnectMultiple (node:net:1142:49)
+[1]     at afterConnectMultiple (node:net:1723:7)
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m15:28:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m15:28:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m16:38:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/ImportarBase.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m16:41:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx, /src/pages/Historico.jsx, /src/pages/Busca.jsx[22m
+[1] [2m16:42:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m16:45:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Busca.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m16:47:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx, /src/pages/Historico.jsx, /src/pages/Busca.jsx, /src/pages/Inconsistencias.jsx[22m
+[1] [2m16:48:01[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m16:48:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m16:48:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m16:48:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m16:49:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[1] [2m16:51:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/TabelaResultado.jsx, /src/index.css[22m
+[1] [2m16:52:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Historico.jsx, /src/index.css[22m
+[1] [2m17:01:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/FormEncaixe.jsx, /src/index.css[22m
+[1] [2m17:01:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m17:01:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m17:09:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:09:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:14:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[1] [2m17:21:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Historico.jsx, /src/pages/Busca.jsx[22m
+[1] [2m17:21:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/NovoEncaixe.jsx, /src/index.css[22m
+[1] [2m17:21:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Busca.jsx, /src/index.css[22m
+[1] [2m17:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[1] [2m17:31:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mrelease/win-unpacked/LICENSES.chromium.html[22m
+[0] Restarting 'backend/server.js'
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m17:46:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/NovoEncaixe.jsx, /src/pages/Dashboard.jsx, /src/pages/ImportarBase.jsx, /src/pages/Historico.jsx, /src/pages/Busca.jsx, /src/pages/Inconsistencias.jsx, /src/pages/Solicitantes.jsx[22m
+[1] [2m17:47:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/index.css[22m
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[0] Restarting 'backend/server.js'
+[0] CROWN ENCAIXES PRO rodando em http://localhost:3333
+[1] [2m17:50:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Outlook.jsx, /src/index.css[22m
